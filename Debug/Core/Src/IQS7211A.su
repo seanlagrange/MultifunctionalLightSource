@@ -1,0 +1,15 @@
+../Core/Src/IQS7211A.c:40:6:initialise	8	static
+../Core/Src/IQS7211A.c:72:6:FlipY	32	static
+../Core/Src/IQS7211A.c:94:6:disableCommsReqEn	32	static
+../Core/Src/IQS7211A.c:111:6:ReadProductNumber	32	static
+../Core/Src/IQS7211A.c:127:5:checkReset	32	static
+../Core/Src/IQS7211A.c:144:6:SoftReset	32	static
+../Core/Src/IQS7211A.c:155:6:AckReset	32	static
+../Core/Src/IQS7211A.c:166:9:getSoftwareMajorNum	32	static
+../Core/Src/IQS7211A.c:175:9:getSoftwareMinorNum	32	static
+../Core/Src/IQS7211A.c:184:6:TP_ReATI	32	static
+../Core/Src/IQS7211A.c:195:6:enableGestureEvent	32	static
+../Core/Src/IQS7211A.c:210:6:enableTPEvent	32	static
+../Core/Src/IQS7211A.c:225:6:writeMM	56	static
+../Core/Src/IQS7211A.c:466:6:setStreamMode	32	static
+../Core/Src/IQS7211A.c:480:6:Touchpad	64	static
